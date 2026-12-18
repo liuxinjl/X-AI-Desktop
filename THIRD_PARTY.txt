@@ -1,0 +1,8 @@
+X-AI Desktop 1.1.0 • Community preview • Liu Xin
+Independent companion for FoloToy AI Passport P10. No account or API keys included.
+Qwen3-TTS-12Hz-0.6B-CustomVoice-4bit by mlx-community, based on Qwen/Qwen3-TTS, Apache 2.0.
+https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-4bit/tree/08c72cad5e2fd0f41730c8bd1f28149585e46361
+The quantized weights are bundled unmodified. See Apache-2.0.txt.
+Opus license in Opus-LICENSE.txt. CPython license in runtime/lib/python3.12/LICENSE.txt.
+Python package licenses and metadata are in runtime/lib/python3.12/site-packages/*dist-info/.
+Includes modified FoloToy AI Passport firmware. See Passport-LICENSE.txt.
