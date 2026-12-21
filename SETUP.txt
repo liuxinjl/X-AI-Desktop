@@ -1,16 +1,21 @@
-X-AI Desktop 1.1.0  ·  Liu Xin  ·  社区测试版
+X-AI Desktop 1.2.1  ·  Liu Xin  ·  社区测试版
 
 适用于 Apple 芯片 Mac，构建目标 macOS 15 或更高版本。请预留 5 GB 空间。
 这份测试包使用本地签名，未获 Apple 公证。仅供可信来源、本地验证。系统拦截时请等待正式签名版本。
 
+任务提醒会把简短的 Codex 会话名发送到连接的 P10，最多保留 20 条在设备内存中。旧版设备仍可使用语音，需升级至 v0.8 才能显示名称。
+
 1. 先退出旧 X-AI 和单独运行的桥接服务。将 X-AI Desktop 拖入“应用程序”，推出安装盘。先安装并登录支持语音输入的 Codex，再打开 X-AI Desktop。语音模型已内置，首次启动需要预热。
 2. 推荐先用 USB 数据线连接 P10。在“设备中心”选择 USB 和串口，点击“连接”。按住 P10 确认键提问，松开发送。也可开启 P10 蓝牙，在“网络管理”扫描并核对设备配对码。USB 和蓝牙不需要专属固件。
-3. 如需 Wi-Fi，已配对的原开发机可继续使用原证书。新 Mac 请进入“网络管理 → 导出专属固件”，选中英文及固件类型。导出不会刷机。备份后使用支持指定偏移量的 ESP32-C3 烧录工具。已安装 X-AI v0.7 且分区相同，用仅应用文件写到 0x10000，勿整片擦除。其他版本请先核对设备和分区，完整文件从 0x0 写入。两种文件不能混用。
+3. 如需 Wi-Fi，已配对的原开发机可继续使用原证书。新 Mac 请进入“网络管理 → 导出专属固件”，选中英文及固件类型。导出不会刷机。备份后使用支持指定偏移量的 ESP32-C3 烧录工具。已安装 X-AI v0.7 至 v0.9 且分区相同，用仅应用文件写到 0x10000，勿整片擦除。其他版本请先核对设备和分区，完整文件从 0x0 写入。两种文件不能混用。
 4. 点击 Wi-Fi 网关连接。长按 P10 上键进入 Wi-Fi 设置，选扫码配网。手机扫第一个码加入临时热点，按下键扫第二个码或访问 http://192.168.4.1/，选择与 Mac 同一局域网的 2.4 GHz WPA2 个人网络，输入密码并保存。重启后在“网络管理”输入 P10 六位码确认，看到已连接即可。请允许本地网络和蓝牙访问。换网可重复扫码，换 Mac 需重新导出。
 5. 退出请用 ⌘Q。备份用户目录下 .xai-p10 时请加密保管，勿分享私钥或配对文件。卸载时退出并移除应用即可，保留该目录供下次安装。私人证书丢失后旧固件无法信任新网关。
 
 本地合成语音，录音和问题通过已登录的 Codex 处理，会使用账号额度。任务监控读取本机 Codex 会话记录。天气与新闻会联网。仅在可信局域网使用。Mac 客户端和语音回答以中文为主。
 
 Quick start • Apple silicon Mac, macOS 15+ target. Local preview, ad hoc signed, not notarized.
-Quit older bridges. Drag X-AI Desktop to Applications. Sign in to Codex. Choose USB and the serial port in 设备中心. Hold OK to talk and release to send. USB and Bluetooth work with stock X-AI v0.7.
-For Wi-Fi, export a Mac-specific firmware from 网络管理 → 导出专属固件. Back up first. Only use the app image at 0x10000 on the same v0.7 partition layout. Full images start at 0x0. Never share your gateway key. Start the gateway, join the same LAN via QR setup, then confirm the six-digit code. The desktop UI and assistant replies are primarily in Chinese. Audio goes to Codex. Speech synthesis runs locally.
+Quit older bridges. Drag X-AI Desktop to Applications. Sign in to Codex. Choose USB and the serial port in 设备中心. Hold OK to talk and release to send. USB and Bluetooth work with stock X-AI v0.9.
+For Wi-Fi, export a Mac-specific firmware from 网络管理 → 导出专属固件. Back up first. Only use the app image at 0x10000 on the same v0.7 through v0.9 partition layout. Full images start at 0x0. Never share your gateway key. Start the gateway, join the same LAN via QR setup, then confirm the six-digit code. The desktop UI and assistant replies are primarily in Chinese. Audio goes to Codex. Speech synthesis runs locally.
+
+P10 v0.9 · 长按上键进入电源管理。默认 30 秒调暗、60 秒息屏。息屏可以接收任务通知，深度休眠时请按键唤醒。
+Hold Up and choose Power to change the 30-second dim and 60-second screen timers. Task alerts can wake a dark screen. Press a key to leave deep sleep.

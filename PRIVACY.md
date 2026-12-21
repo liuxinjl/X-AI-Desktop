@@ -8,3 +8,6 @@
 Codex processes recorded speech using your signed-in account. This may send audio over the network and consume account allowance. Speech synthesis runs on your Mac. The monitor reads local Codex sessions and task status. Relevant task details may be shared with Codex during a voice query. Weather and news requests use external services.
 
 Use a trusted network. Gateway keys, pairing records and preferences stay in your user profile. Keep them private and redact personal information before opening a public issue.
+
+任务提醒会向已连接的 P10 发送简短会话名。设备内存最多保留 20 条提醒。
+Short session titles are sent to the connected P10. It keeps up to 20 alerts in memory.
